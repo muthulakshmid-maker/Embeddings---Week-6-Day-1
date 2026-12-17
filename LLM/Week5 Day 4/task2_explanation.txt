@@ -1,0 +1,3 @@
+Wildcard origins should not be used with credentials because they allow requests from any origin, which can expose sensitive user information.
+
+Browsers require a specific allowed origin when credentialed CORS requests are used, rather than a wildcard origin.

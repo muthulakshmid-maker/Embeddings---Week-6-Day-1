@@ -1,0 +1,7 @@
+Dependency injection allows us to provide required objects to a function without creating them inside the function.
+
+It improves code reusability by sharing common resources such as LLM clients and database sessions.
+
+It makes testing easier because we can replace real dependencies with fake objects.
+
+It reduces code coupling and makes applications easier to maintain.

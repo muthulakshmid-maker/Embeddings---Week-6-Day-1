@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CORS Test</title>
+</head>
+<body>
+    <h2>FastAPI CORS Testing</h2>
+
+    <button onclick="testAPI()">Test API</button>
+
+    <p id="result">Click the button to test CORS.</p>
+
+    <script>
+        async function testAPI() {
+            const result = document.getElementById("result");
+
+            try {
+                const response = await fetch(
+                    "http://127.0.0.1:8000/sessions/session123"
+                );
+
+                const data = await response.json();
+
+                result.textContent = JSON.stringify(data);
+
+            } catch (error) {
+                result.textContent = "CORS Error: " + error.message;
+                console.error("CORS Error:", error);
+            }
+        }
+    </script>
+</body>
+</html>
